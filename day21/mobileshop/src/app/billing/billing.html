@@ -1,0 +1,9 @@
+<p>billing details</p>
+<div *ngIf="billingData" class="billing">
+  <h2>Billing Details</h2>
+  <p>Product: {{ billingData.name }}</p>
+  <p>Price per unit: ₹{{ billingData.price }}</p>
+  <label>Quantity:</label>
+  <input type="number" [(ngModel)]="billingData.quantity" min="1">
+  <p><b>Total:</b> ₹{{ totalPrice }}</p>
+</div>

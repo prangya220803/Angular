@@ -1,0 +1,30 @@
+<h3>Different Binding Types in Angular</h3>
+
+<p>Interpolation</p>
+<h5>
+  Addition of 3 and 5 with
+  Interpolation is {{3+5}}
+</h5>
+<h5>
+  Addition of 3 and 5 without
+  Interpolation is {{3+5}}
+</h5>
+
+<p>Welcome, {{ name }}!</p>
+<p>Your age is {{ age }}.</p>
+<p>==========================================================================================</p>
+
+<p>Property Binding</p>
+<button [style.height.px]="btnheight" [style.width.px]="btnwidth">click me</button>
+<p>==========================================================================================</p>
+
+<p>Event Binding</p>
+<button (click)="addProduct()">Add Product</button>
+<p>===========================================================================================</p>
+
+<p>Two-way Binding</p>
+<p>Without using ngModel</p>
+
+<input [value]="firstname" (input)="firstname = $event.target.value" />
+<p>Welcome, {{ firstname }}!</p>
+

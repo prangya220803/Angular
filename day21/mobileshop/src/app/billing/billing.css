@@ -1,0 +1,10 @@
+.billing {
+  border: 2px solid #444;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 5px;
+}
+input {
+  width: 60px;
+  margin-left: 10px;
+}

@@ -1,0 +1,16 @@
+<input type="text" #nameInput placeholder="Enter Customer Name">
+<input type="text" #addressInput placeholder="Enter Customer Address">
+
+<p>product-list</p>
+<div class="products">
+  <div *ngFor="let p of products" class="product-card">
+    <img [src]="p.imageUrl" alt="{{ p.name }}" width="150">
+    <h3>{{ p.name }}</h3>
+    <p>Price: ₹{{ p.price }}</p>
+    <button (click)="selectProduct(p, nameInput.value, addressInput.value)">Buy</button>
+  </div>
+
+  <div *ngIf="successMessage" style="color: blue; margin-top: 10px;">
+    {{ successMessage }}
+  </div>
+</div>

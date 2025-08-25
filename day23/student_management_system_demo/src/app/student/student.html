@@ -1,0 +1,33 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <form (ngSubmit)="saveStudent()" #studentForm="ngForm">
+    <input type="text" [(ngModel)]="student.name" name="name" placeholder="Enter Name" required>
+    <input type="number" [(ngModel)]="student.age" name="age" placeholder="Enter Age" required>
+    <input type="text" [(ngModel)]="student.course" name="course" placeholder="Enter Course" required>
+    <button type="submit">{{ editIndex === null ? 'Add Student' : 'Update Student' }}</button>
+  </form>
+
+  <h2>Student List</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of students; let i = index">
+        <td>{{ s.name }}</td>
+        <td>{{ s.age }}</td>
+        <td>{{ s.course }}</td>
+        <td>
+          <button (click)="editStudent(i)">Edit</button>
+          <button (click)="deleteStudent(i)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
